@@ -9,8 +9,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Ashutosh166/DSA/tree/master/0062-unique-paths) |
+| [0377-combination-sum-iv](https://github.com/Ashutosh166/DSA/tree/master/0377-combination-sum-iv) |
 ## Combinatorics
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Ashutosh166/DSA/tree/master/0062-unique-paths) |
+## Array
+|  |
+| ------- |
+| [0377-combination-sum-iv](https://github.com/Ashutosh166/DSA/tree/master/0377-combination-sum-iv) |
 <!---LeetCode Topics End-->
